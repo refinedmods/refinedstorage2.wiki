@@ -1,3 +1,6 @@
+# Why a new major version of Refined Storage?
+See [Why Refined Storage 2?](Why Refined Storage 2?)
+
 # Feature "X" is missing
 That is correct, Refined Storage 2 is still in development so MANY features are missing, don't be disappointed. I'm working on it!
 

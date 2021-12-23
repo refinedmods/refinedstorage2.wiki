@@ -1,6 +1,6 @@
 # Setting up Fabric
 
-You'll need a Fabric instance to play Refined Storage 2.
+You'll need a Fabric instance to play Refined Storage 2 (for now).
 
 # Downloading the mod
 

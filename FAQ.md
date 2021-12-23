@@ -16,6 +16,16 @@ My development environment currently uses Fabric, but the goal is to have it wor
 # Why a rewrite?
 See above!
 
+# There are many features missing!
+
+I know! I'm working on it.
+
+# Where can we find a roadmap?
+
+On the issue tracker, and under "Projects": https://github.com/orgs/refinedmods/projects/6
+
+The mod is developed in milestones, and every milestone gets a few releases.
+
 # Will "RS2" be like "AE2"?
 No, and I'm just now realizing that the name "RS2" has a connotation with "AE2".
 

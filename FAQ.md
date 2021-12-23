@@ -25,6 +25,6 @@ In terms of features the mod will largely stay the same. There will be some subt
 
 # When will RS2 be released on CurseForge?
 
-*As of september 2021*
+*As of december 2021*
 
-No ETA will be given and not for the near future. In this stage of development, the mod is too unstable to warrant a CurseForge release.
+No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge release.

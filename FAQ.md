@@ -26,6 +26,9 @@ On the issue tracker, and under "Projects": https://github.com/orgs/refinedmods/
 
 The mod is developed in milestones, and every milestone gets a few releases.
 
+# I found an issue! Where do I report?
+Here, on this GitHub repository: https://github.com/refinedmods/refinedstorage2/issues
+
 # Will "RS2" be like "AE2"?
 No, and I'm just now realizing that the name "RS2" has a connotation with "AE2".
 

@@ -10,8 +10,6 @@ Rewriting a mod the size of Refined Storage can be a huge trap and could very we
 
 The mod is being rewritten with an enchanced focus on quality (that's why it is taking so long!) and to be modloader independent.
 
-I chose Fabric because I'm excited to try out Fabric and its ecosystem, and because it gives players an incentive to try out the new version, since Forge has a complete working edition already.
-
 In terms of features the mod will largely stay the same. There will be some subtle differences here and there, but nothing too huge. See it as a new coat of paint.
 
 Because I'm working full-time, I have to divide my time better. Time is the most precious thing in life and in my free time I want to work on things that I enjoy the most. Working on RS 2 gives me the most enjoyment, so most time will be going to that.

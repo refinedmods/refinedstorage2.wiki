@@ -7,7 +7,7 @@ You'll need a Fabric or Forge instance to play Refined Storage 2.
 Refined Storage 2 hasn't been released officially yet so there are no builds available on CurseForge at the moment.
 
 A new version is built after every commit which you can
-download [here](https://github.com/refinedmods/refinedstorage2/actions/workflows/build.yml?query=branch%3Amain).
+download [here](https://github.com/refinedmods/refinedstorage2/actions/workflows/build.yml?query=branch%3Adevelop).
 
 If you want to use a more stable version, head over to
 the [releases](https://github.com/refinedmods/refinedstorage2/releases) page.

@@ -8,7 +8,7 @@ I've learned a lot the past few years. I started Refined Storage when I was a ki
 
 Rewriting a mod the size of Refined Storage can be a huge trap and could very well fail due to the effort required, but I feel like this is required to secure the future of the mod.
 
-The mod is being rewritten with an enchanced focus on quality (that's why it is taking so long!) and to be decoupled from any mod loader. My development environment currently uses Fabric, but the goal is to have it work on Forge as well.
+The mod is being rewritten with an enchanced focus on quality (that's why it is taking so long!) and to be modloader independent.
 
 I chose Fabric because I'm excited to try out Fabric and its ecosystem, and because it gives players an incentive to try out the new version, since Forge has a complete working edition already.
 

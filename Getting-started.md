@@ -1,10 +1,10 @@
-# Setting up Fabric
+# Setting up Fabric or Fabric
 
-You'll need a Fabric instance to play Refined Storage 2 (for now).
+You'll need a Fabric or Forge instance to play Refined Storage 2.
 
 # Downloading the mod
 
-Refined Storage 2 hasn't been released yet so there are no builds available on CurseForge at the moment.
+Refined Storage 2 hasn't been released officially yet so there are no builds available on CurseForge at the moment.
 
 A new version is built after every commit which you can
 download [here](https://github.com/refinedmods/refinedstorage2/actions/workflows/build.yml?query=branch%3Amain).
@@ -21,4 +21,4 @@ using.
 
 Refined Storage 2 auto-generates a `refinedstorage2.toml` config file in the `config/` directory of your instance.
 
-It is possible to edit the config in-game through [ClothConfig](https://github.com/shedaniel/cloth-config) as well.
+It is possible to edit the config in-game through [ClothConfig](https://github.com/shedaniel/cloth-config) on Fabric as well.

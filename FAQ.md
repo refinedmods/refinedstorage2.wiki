@@ -4,14 +4,13 @@ See [[Why Refined Storage 2?]]
 # Feature "X" is missing
 That is correct, Refined Storage 2 is still in development so MANY features are missing, don't be disappointed. I'm working on it!
 
-# Why Fabric?
-I chose Fabric because I'm excited to try out Fabric and its ecosystem, and because it gives players an incentive to try out the new version, since Forge has a complete working edition already.
+# For which mod loaders does RS 2 have support?
+Forge and Fabric.
 
-I recommend that people not stress too much about the choice of modloader. I'm making RS 2 in function of code quality and future-proofing, not in function of a modloader.
+# Why also support Fabric?
+Refined Storage 2 has Fabric support because I'm excited to try out Fabric and its ecosystem, and because it gives players an incentive to try out the new version, since Forge has a complete working edition already.
 
-The reason for RS 2 isn't "porting to Fabric", although it's a nice side effect.
-
-My development environment currently uses Fabric, but the goal is to have it work on Forge as well.
+The reason for RS 2 isn't "porting to Fabric", although it's a nice side effect. I'm making RS 2 in function of code quality and future-proofing, not in function of a modloader.
 
 # Why a rewrite?
 See above!
@@ -38,6 +37,6 @@ In terms of features the mod will largely stay the same. There will be some subt
 
 # When will RS2 be released on CurseForge?
 
-*As of december 2021*
+*As of january 2022*
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge release.

@@ -12,6 +12,8 @@ Refined Storage 2 has Fabric support because I'm excited to try out Fabric and i
 
 The reason for RS 2 isn't "porting to Fabric", although it's a nice side effect. I'm making RS 2 in function of code quality and future-proofing, not in function of a modloader.
 
+It is also a good excercise to make the code modloader independent.
+
 # Why a rewrite?
 See above!
 

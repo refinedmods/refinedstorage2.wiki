@@ -1,4 +1,4 @@
-# Setting up Fabric or Fabric
+# Setting up your modloader
 
 You'll need a Fabric or Forge instance to play Refined Storage 2.
 

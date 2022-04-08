@@ -42,3 +42,7 @@ In terms of features the mod will largely stay the same. There will be some subt
 *As of February 2022*
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge release.
+
+# So where can I download it?
+
+See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod

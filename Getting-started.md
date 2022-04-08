@@ -12,6 +12,8 @@ download [here](https://github.com/refinedmods/refinedstorage2/actions/workflows
 If you want to use a more stable version, head over to
 the [releases](https://github.com/refinedmods/refinedstorage2/releases) page.
 
+Use the `refinedstorage2-platform-fabric-{version}.jar` or `refinedstorage2-platform-forge-{version}.jar` JAR file, depending on your modloader of choice.
+
 # Installing the mod
 
 Place the Refined Storage 2 JAR file in the `mods/` directory of your instance, or, add it via the launcher that you are

@@ -9,7 +9,7 @@ and [Team Reborn Energy](https://github.com/TechReborn/Energy).
 
 ## Suggested dependencies
 
-The Grid has integration with [Roughly Enough Items](https://github.com/shedaniel/RoughlyEnoughItems).
+The Grid has integration with [Just Enough Items](https://github.com/mezz/JustEnoughItems) and [Roughly Enough Items](https://github.com/shedaniel/RoughlyEnoughItems).
 
 An in-game configuration screen is accessible via [ModMenu](https://github.com/TerraformersMC/ModMenu).
 
@@ -21,4 +21,4 @@ Refined Storage 2 has no required dependencies.
 
 ## Suggested dependencies
 
-The Grid has integration with [Just Enough Items](https://github.com/mezz/JustEnoughItems).
+The Grid has integration with [Just Enough Items](https://github.com/mezz/JustEnoughItems) and [Roughly Enough Items](https://github.com/shedaniel/RoughlyEnoughItems).

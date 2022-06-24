@@ -43,6 +43,18 @@ In terms of features the mod will largely stay the same. There will be some subt
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge release.
 
+# When is RS2 "done"?
+
+There is no ETA. RS2 will be done as soon as it reaches feature parity with RS1.
+
+# Will RS2 replace RS1?
+
+Yes. As soon as RS2 has feature parity with RS1, RS2 will replace RS1.
+
+This will only happen between Minecraft versions, that way we can more easily break compatibility.
+
+That means that RS1 and RS2 won't ever be "officially" released on the same Minecraft version.
+
 # So where can I download it?
 
 See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod

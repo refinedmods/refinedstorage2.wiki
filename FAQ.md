@@ -47,6 +47,13 @@ No ETA will be given and not for the near future. In this stage of development, 
 
 There is no ETA. RS2 will be done as soon as it reaches feature parity with RS1.
 
+# Where can I track progress?
+
+RS2 development is split up into 4 milestones.
+
+- [Check out our milestones](https://github.com/refinedmods/refinedstorage2/milestones)
+- [Check out our project board to see what's in progress](https://github.com/orgs/refinedmods/projects/6)
+
 # Will RS2 replace RS1?
 
 Yes. As soon as RS2 has feature parity with RS1, RS2 will replace RS1.

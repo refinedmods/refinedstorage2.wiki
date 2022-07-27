@@ -1,8 +1,14 @@
 # Why a new major version of Refined Storage?
 See [[Why Refined Storage 2?]]
 
-# Feature "X" is missing
+# There are many features missing!
 That is correct, Refined Storage 2 is still in development so MANY features are missing, don't be disappointed. I'm working on it!
+
+- [Check out our milestones](https://github.com/refinedmods/refinedstorage2/milestones)
+- [Check out our project board to see what's in progress](https://github.com/orgs/refinedmods/projects/6)
+
+# I have an idea for a new feature
+Report those on the Refined Storage 1 repository (not this one). If the idea is accepted, it will be added into RS 2, or on RS 1 *and* RS 2.
 
 # For which mod loaders does RS 2 have support?
 Forge and Fabric.
@@ -16,10 +22,6 @@ It is also a good excercise to make the code modloader independent.
 
 # Why a rewrite?
 See above!
-
-# There are many features missing!
-
-I know! I'm working on it.
 
 # Where can we find a roadmap?
 

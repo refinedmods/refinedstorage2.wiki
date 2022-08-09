@@ -67,3 +67,7 @@ That means that RS1 and RS2 won't ever be "officially" released on the same Mine
 # So where can I download it?
 
 See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod
+
+# How do I install it?
+
+See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod

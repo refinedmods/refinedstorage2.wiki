@@ -45,7 +45,7 @@ In terms of features the mod will largely stay the same. There will be some subt
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge release.
 
-# When is RS2 "done"?
+# When is RS2 "done"? ETA?
 
 There is no ETA. RS2 will be done as soon as it reaches feature parity with RS1.
 
@@ -71,3 +71,7 @@ See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloa
 # How do I install it?
 
 See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod
+
+# Does RS2 have any dependencies?
+
+See: https://github.com/refinedmods/refinedstorage2/wiki/Dependencies

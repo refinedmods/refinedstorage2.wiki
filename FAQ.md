@@ -45,7 +45,7 @@ In terms of features the mod will largely stay the same. There will be some subt
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge release.
 
-RS2 will retrieve a CurseForge if it reaches feature parity with RS 1.
+RS 2 will retrieve a CurseForge if it reaches feature parity with RS 1.
 
 # When is RS2 "done"? ETA?
 

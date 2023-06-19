@@ -70,6 +70,10 @@ Refined Storage 2 has Fabric support because I'm excited to try out Fabric and i
 
 The reason for Refined Storage 2 isn't "porting to Fabric", although it's a nice side effect. I'm making Refined Storage 2 in function of code quality and future-proofing, not in function of a modloader. It is also a good excercise to make the code modloader independent.
 
+# Is there a Fabric release for Refined Storage 1? Will Refined Storage 1 gain Fabric support?
+
+No. One of the goals for Refined Storage 2 is to gain support for the Fabric mod loader. We are working on it, but not for Refined Storage 1.
+
 # Will "RS2" be like "AE2"?
 
 No, and I'm just now realizing that the name "RS2" has a connotation with "AE2". This is unintended, it's simply the next major version number for Refined Storage.

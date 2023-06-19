@@ -21,9 +21,9 @@ See [[Why Refined Storage 2?]]
 
 See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod
 
-# How do install Refined Storage 2?
+# How do I install Refined Storage 2?
 
-See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod
+See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#installing-the-mod
 
 # Does Refined Storage 2 have any dependencies?
 

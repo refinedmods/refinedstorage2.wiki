@@ -84,4 +84,4 @@ No, and I'm just now realizing that the name "RS2" has a connotation with "AE2".
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge or Modrinth release.
 
-Refined Storage 2 will retrieve an official release if it reaches feature parity with Refined Storage 1.
+Refined Storage 2 will get an official release if it reaches feature parity with Refined Storage 1.

@@ -78,10 +78,10 @@ No. One of the goals for Refined Storage 2 is to gain support for the Fabric mod
 
 No, and I'm just now realizing that the name "RS2" has a connotation with "AE2". This is unintended, it's simply the next major version number for Refined Storage.
 
-# When will Refined Storage 2 be released on CurseForge?
+# When will Refined Storage 2 be released on CurseForge or Modrinth?
 
-*As of June 2023*
+*As of August 2023*
 
-No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge release.
+No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge or Modrinth release.
 
-Refined Storage 2 will retrieve a CurseForge release if it reaches feature parity with Refined Storage 1.
+Refined Storage 2 will retrieve an official release if it reaches feature parity with Refined Storage 1.

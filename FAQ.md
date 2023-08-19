@@ -37,15 +37,18 @@ Here, on this GitHub repository: https://github.com/refinedmods/refinedstorage2/
 
 Refined Storage 2 is still in development so many features are missing, don't be disappointed.
 
+# Where can we find a roadmap? How can we track progress?
+
 There are multiple ways to check progress:
 - [Check out our milestones](https://github.com/refinedmods/refinedstorage2/milestones)
 - [Check out our project board](https://github.com/orgs/refinedmods/projects/6)
 
-# Where can we find a roadmap? How can we track progress?
-
-On the issue tracker, and under "Projects": https://github.com/orgs/refinedmods/projects/6
-
 The mod is developed in milestones, and every milestone gets a few releases.
+
+- Milestone 1 has been completed and brought all the core features, basic functionality.
+- Milestone 2 has been completed and brought features related to input/output, interacting with the world.
+- Milestone 3 is in progress and will bring more networking tools and wireless access.
+- Milestone 4 is planned and will bring autocrafting.
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 

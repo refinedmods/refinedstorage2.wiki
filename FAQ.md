@@ -47,7 +47,7 @@ The mod is developed in milestones, and every milestone gets a few releases.
 
 - Milestone 1 has been completed and brought all the core features, basic functionality.
 - Milestone 2 has been completed and brought features related to input/output, interacting with the world.
-- Milestone 3 is in progress and will bring more networking tools and wireless access.
+- Milestone 3 is in progress and will bring more networking and wireless access tools.
 - Milestone 4 is planned and will bring autocrafting.
 
 # When is Refined Storage 2 "done"? Can you give an ETA?

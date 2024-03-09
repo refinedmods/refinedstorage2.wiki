@@ -1,6 +1,6 @@
 # Setting up your modloader
 
-You'll need a Fabric or Forge instance to play Refined Storage 2.
+You'll need a Fabric or NeoForge instance to play Refined Storage 2.
 
 # Downloading the mod
 

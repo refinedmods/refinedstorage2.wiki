@@ -13,7 +13,7 @@ The Grid has integration with [Just Enough Items](https://github.com/mezz/JustEn
 
 An in-game configuration screen is accessible via [ModMenu](https://github.com/TerraformersMC/ModMenu).
 
-# Refined Storage 2 for Forge
+# Refined Storage 2 for NeoForge
 
 ## Required dependencies
 

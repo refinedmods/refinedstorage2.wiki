@@ -5,7 +5,7 @@ Refined Storage 2 is the next major version, an evolution, of Refined Storage (1
 
 In terms of features the mod will largely stay the same. There will be some subtle differences here and there, but nothing too huge. See it as a new coat of paint. When Refined Storage 2 nears completion, we will share a list of the most important changes.
 
-Besides slight changes to the existing feature set, Refined Storage 2 will have support for the Fabric mod loader (along the Forge mod loader).
+Besides slight changes to the existing feature set, Refined Storage 2 will have support for the Fabric mod loader (along the NeoForge mod loader).
 
 # Will Refined Storage 2 replace Refined Storage 1?
 
@@ -65,11 +65,11 @@ From there, multiple things can happen:
 
 # For which mod loaders does Refined Storage 2 have support?
 
-Forge and Fabric.
+NeoForge and Fabric.
 
 # Why also support Fabric?
 
-Refined Storage 2 has Fabric support because I'm excited to try out Fabric and its ecosystem, and because it gives players an incentive to try out the new version, since Forge has a complete working edition already.
+Refined Storage 2 has Fabric support because I'm excited to try out Fabric and its ecosystem, and because it gives players an incentive to try out the new version, since NeoForge has a complete working edition already.
 
 The reason for Refined Storage 2 isn't "porting to Fabric", although it's a nice side effect. I'm making Refined Storage 2 in function of code quality and future-proofing, not in function of a modloader. It is also a good excercise to make the code modloader independent.
 

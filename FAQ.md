@@ -77,7 +77,7 @@ The reason for Refined Storage 2 isn't "porting to Fabric", although it's a nice
 
 No. One of the goals for Refined Storage 2 is to gain support for the Fabric mod loader. We are working on it, but not for Refined Storage 1.
 
-# Can you backport/release Refined Storage 2 to older Minecraft versions?
+# Can you backport/release/maintain Refined Storage 2 for older Minecraft versions?
 
 No, since Refined Storage 2 is still in active development, it does not make sense to spend time backporting.
 

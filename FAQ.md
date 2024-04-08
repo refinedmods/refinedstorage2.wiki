@@ -89,7 +89,7 @@ No, and I'm just now realizing that the name "RS2" has a connotation with "AE2".
 
 # When will Refined Storage 2 be released on CurseForge or Modrinth?
 
-*As of August 2023*
+*As of April 2024*
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge or Modrinth release.
 

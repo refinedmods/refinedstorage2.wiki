@@ -8,7 +8,7 @@ I've learned a lot the past few years. I started Refined Storage when I was a ki
 
 Rewriting a mod the size of Refined Storage can be a huge trap and could very well fail due to the effort required, but I feel like this is required to secure the future of the mod.
 
-The mod is being rewritten with an enchanced focus on quality (that's why it is taking so long!) and to be modloader independent.
+The mod is being rewritten with an enhanced focus on quality (that's why it is taking so long!) and to be modloader independent.
 
 In terms of features the mod will largely stay the same. There will be some subtle differences here and there, but nothing too huge. See it as a new coat of paint.
 

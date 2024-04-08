@@ -81,6 +81,8 @@ No. One of the goals for Refined Storage 2 is to gain support for the Fabric mod
 
 No, since Refined Storage 2 is still in active development, it does not make sense to spend time backporting.
 
+All time is going into getting Refined Storage 2 done.
+
 # Will "RS2" be like "AE2"?
 
 No, and I'm just now realizing that the name "RS2" has a connotation with "AE2". This is unintended, it's simply the next major version number for Refined Storage.

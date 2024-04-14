@@ -55,7 +55,7 @@ The mod is developed in milestones, and every milestone gets a few releases.
 
 | Refined Storage 2 version | Minecraft version | New features                                                                           |
 |---------------------------|-------------------|----------------------------------------------------------------------------------------|
-| v2.0.0-milestone.1.0      |                   | Base (Controller, Cable, Grid, Storage Disk)                                           |
+| v2.0.0-milestone.1.0      | 1.16.4            | Base (Controller, Cable, Grid, Storage Disk)                                           |
 | v2.0.0-milestone.1.1      | 1.17.1            |                                                                                        |
 | v2.0.0-milestone.1.2      | 1.18.1            | Fluid Grid, Fluid Storage Disk                                                         |
 | v2.0.0-milestone.1.3      |                   | Forge support                                                                          |

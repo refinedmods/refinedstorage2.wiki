@@ -62,7 +62,7 @@ The mod is developed in milestones, and every milestone gets a few releases.
 | v2.0.0-milestone.1.4      | 1.18.2            | Item Storage Block, Fluid Storage Block                                                |
 | v2.0.0-milestone.2.0      | 1.19              |                                                                                        |
 | v2.0.0-milestone.2.1      | 1.19.1            | Importer                                                                               |
-| v2.0.0-milestone.2.2      |                   | Upgrades (speed & stack)                                                               |
+| v2.0.0-milestone.2.2      |                   | Speed Upgrade, Stack Upgrade                                                           |
 | v2.0.0-milestone.2.3      | 1.19.2            |                                                                                        |
 | v2.0.0-milestone.2.4      |                   | Exporters, Interface and External Storage                                              |
 | v2.0.0-milestone.2.5      |                   |                                                                                        |

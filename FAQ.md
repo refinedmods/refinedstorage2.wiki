@@ -57,9 +57,9 @@ The mod is developed in milestones, and every milestone gets a few releases.
 |---------------------------|-------------------|----------------------------------------------------------------------------------------|
 | v2.0.0-milestone.1.0      |                   | Base (Controller, Cable, Grid, Storage Disk)                                           |
 | v2.0.0-milestone.1.1      | 1.17.1            |                                                                                        |
-| v2.0.0-milestone.1.2      | 1.18.1            | Fluids (grid, disks)                                                                   |
+| v2.0.0-milestone.1.2      | 1.18.1            | Fluid Grid, Fluid Storage Disk                                                         |
 | v2.0.0-milestone.1.3      |                   | Forge support                                                                          |
-| v2.0.0-milestone.1.4      | 1.18.2            | Storage block (item & fluid)                                                           |
+| v2.0.0-milestone.1.4      | 1.18.2            | Item Storage Block, Fluid Storage Block                                                |
 | v2.0.0-milestone.2.0      | 1.19              |                                                                                        |
 | v2.0.0-milestone.2.1      | 1.19.1            | Importer                                                                               |
 | v2.0.0-milestone.2.2      |                   | Upgrades (speed & stack)                                                               |
@@ -67,17 +67,17 @@ The mod is developed in milestones, and every milestone gets a few releases.
 | v2.0.0-milestone.2.4      |                   | Exporters, Interface and External Storage                                              |
 | v2.0.0-milestone.2.5      |                   |                                                                                        |
 | v2.0.0-milestone.2.6      |                   |                                                                                        |
-| v2.0.0-milestone.2.7      | 1.19.3            | Merged fluid grid and item grid into one generic grid                                  |
+| v2.0.0-milestone.2.7      | 1.19.3            | Merged Fluid Grid and item Grid into one generic Grid                                  |
 | v2.0.0-milestone.2.8      |                   | Crafting Grid, colored cables                                                          |
 | v2.0.0-milestone.2.9      |                   | Detector                                                                               |
-| v2.0.0-milestone.2.10     | 1.19.4            | Destructor, Fortune upgrade, Silk Touch Upgrade                                        |
+| v2.0.0-milestone.2.10     | 1.19.4            | Destructor, Fortune Upgrade, Silk Touch Upgrade                                        |
 | v2.0.0-milestone.2.11     | 1.20.1            |                                                                                        |
 | v2.0.0-milestone.2.12     |                   | Constructor, Regulator Upgrade                                                         |
 | v2.0.0-milestone.2.13     |                   | Fluid support for the Interface                                                        |
 | v2.0.0-milestone.2.14     |                   | JEI/REI ghost ingredient support                                                       |
 | v2.0.0-milestone.3.0      |                   | Dropped Forge in favor of NeoForge, Wireless Grid, Wireless Transmitter, Range Upgrade |
 | v2.0.0-milestone.3.1      |                   | Curios/Trinket support, Storage Monitor                                                |
-| v2.0.0-milestone.3.2      |                   | Configuration card, Network Receiver/Transmitter                                       |
+| v2.0.0-milestone.3.2      |                   | Configuration Card, Network Receiver/Transmitter                                       |
 | v2.0.0-milestone.3.3      | 1.20.4            | Portable Grid                                                                          |
 | v2.0.0-milestone.3.4      |                   | Void excess mode                                                                       |
 | v2.0.0-milestone.3.5      |                   | Security Manager         

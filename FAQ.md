@@ -79,9 +79,11 @@ No. One of the goals for Refined Storage 2 is to gain support for the Fabric mod
 
 # Can you backport/release/maintain Refined Storage 2 for older Minecraft versions?
 
-No, since Refined Storage 2 is still in active development, it does not make sense to spend time backporting.
+No, since Refined Storage 2 is still in active development, it does not make sense to spend time backporting to older Minecraft versions.
 
 All time is going into getting Refined Storage 2 done.
+
+Refined Storage 2 only supports the latest Minecraft version, and will update as soon as a new Minecraft version comes out.
 
 # Will "RS2" be like "AE2"?
 

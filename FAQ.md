@@ -80,8 +80,9 @@ The mod is developed in milestones, and every milestone gets a few releases.
 | v2.0.0-milestone.3.2      |                   | Configuration Card, Network Receiver/Transmitter                                       |
 | v2.0.0-milestone.3.3      | 1.20.4            | Portable Grid                                                                          |
 | v2.0.0-milestone.3.4      |                   | Void excess mode                                                                       |
-| v2.0.0-milestone.3.5      |                   | Security Manager         
-| v2.0.0-milestone.3.6      |                   | *Work in progress (Relay, subnetworks)* |         
+| v2.0.0-milestone.3.5      |                   | Security Manager                                                                       |
+| v2.0.0-milestone.3.6      |                   | Relay, subnetworks                                                                     |
+| v2.0.0-milestone.3.7      |                   | *In progress: Disk Manipulator*                                                        |         
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 
@@ -124,7 +125,7 @@ No, and I'm just now realizing that the name "RS2" has a connotation with "AE2".
 
 # When will Refined Storage 2 be released on CurseForge or Modrinth?
 
-*As of April 2024*
+*As of May 2024*
 
 No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge or Modrinth release.
 

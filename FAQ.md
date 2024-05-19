@@ -55,7 +55,7 @@ The mod is developed in milestones, and every milestone gets a few releases.
 
 | Refined Storage 2 version | Minecraft version | New features                                                                           |
 |---------------------------|-------------------|----------------------------------------------------------------------------------------|
-| v2.0.0-milestone.1.0      | 1.16.4            | Base (Controller, Cable, Grid, Storage Disk)                                           |
+| v2.0.0-milestone.1.0      | 1.16.4            | Controller, Cable, Grid, Storage Disk                                                  |
 | v2.0.0-milestone.1.1      | 1.17.1            |                                                                                        |
 | v2.0.0-milestone.1.2      | 1.18.1            | Fluid Grid, Fluid Storage Disk                                                         |
 | v2.0.0-milestone.1.3      |                   | Forge support                                                                          |
@@ -82,7 +82,7 @@ The mod is developed in milestones, and every milestone gets a few releases.
 | v2.0.0-milestone.3.4      |                   | Void excess mode                                                                       |
 | v2.0.0-milestone.3.5      |                   | Security Manager                                                                       |
 | v2.0.0-milestone.3.6      |                   | Relay, subnetworks                                                                     |
-| v2.0.0-milestone.3.7      |                   | *In progress: Disk Manipulator*                                                        |         
+| *v2.0.0-milestone.3.7*    |                   | *In progress: Disk Manipulator*                                                        |         
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 

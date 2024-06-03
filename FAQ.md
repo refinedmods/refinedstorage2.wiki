@@ -82,7 +82,8 @@ The mod is developed in milestones, and every milestone gets a few releases.
 | v2.0.0-milestone.3.4      |                   | Void excess mode                                                                       |
 | v2.0.0-milestone.3.5      |                   | Security Manager                                                                       |
 | v2.0.0-milestone.3.6      |                   | Relay, subnetworks                                                                     |
-| *v2.0.0-milestone.3.7*    |                   | *In progress: Disk Manipulator*                                                        |         
+| v2.0.0-milestone.3.7      |                   | JEI integration moved to addon mod                                                     |
+| *v2.0.0-milestone.3.8*    |                   | *In progress: Disk Manipulator*                                                        |         
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 

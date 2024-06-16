@@ -88,7 +88,8 @@ The mod is developed in milestones, and every milestone gets a few releases.
 | v2.0.0-milestone.3.10     |                   |                                                                                        |
 | v2.0.0-milestone.3.11     |                   | Curios integration moved to addon mod                                                  |
 | v2.0.0-milestone.3.12     |                   | Trinkets integration moved to addon mod                                                |
-| *v2.0.0-milestone.3.13*    |                   | *In progress: Disk Manipulator*                                                       |         
+| v2.0.0-milestone.3.13     |                   |                                                                                        |
+| *v2.0.0-milestone.3.14*   |                   | *In progress: Disk Manipulator*                                                        |         
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 

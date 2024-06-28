@@ -47,8 +47,8 @@ The mod is developed in milestones, and every milestone gets a few releases.
 
 - [x] Milestone 1 has been completed and brought all the core features, basic functionality.
 - [x] Milestone 2 has been completed and brought features related to input/output, interacting with the world.
-- [ ] Milestone 3 is in progress and will bring more networking and wireless access tools.
-- [ ] Milestone 4 is planned and will bring autocrafting.
+- [x] Milestone 3 has been completed and brought more networking and wireless access tools.
+- [ ] Milestone 4 is in progress and will bring autocrafting and Mekanism chemical integration.
 
 
 # What Minecraft version do these milestone releases support?

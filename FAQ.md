@@ -90,7 +90,9 @@ The mod is developed in milestones, and every milestone gets a few releases.
 | v2.0.0-milestone.3.12     |                   | Trinkets integration moved to addon mod                                                |
 | v2.0.0-milestone.3.13     |                   |                                                                                        |
 | v2.0.0-milestone.3.14     |                   | Disk Interface (formerly known as "Disk Manipulator")                                  |
-| *v2.0.0-milestone.4.0*    | *1.21*            | *Work in progress*                                                                     | 
+| v2.0.0-milestone.4.0      | 1.21              |                                                                                        | 
+| v2.0.0-milestone.4.1      |                   |                                                                                        | 
+| *v2.0.0-milestone.4.2*    |                   | *Work in progress: autocrafting*                                                       | 
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 

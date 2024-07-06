@@ -53,7 +53,7 @@ The mod is developed in milestones, and every milestone gets a few releases.
 
 # What Minecraft version do these milestone releases support?
 
-See [Development history]
+See [Development history](Development history)
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 

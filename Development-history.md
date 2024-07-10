@@ -39,4 +39,5 @@
 | v2.0.0-milestone.4.1      |                   |                                                                                        | 
 | v2.0.0-milestone.4.2      |                   |                                                                                        | 
 | v2.0.0-milestone.4.3      |                   |                                                                                        | 
-| *v2.0.0-milestone.4.4*    |                   | *Work in progress: autocrafting*                                                       | 
+| v2.0.0-milestone.4.4      |                   |                                                                                        | 
+| *v2.0.0-milestone.4.5*    |                   | *Work in progress: Pattern Grid and Pattern*                                           | 

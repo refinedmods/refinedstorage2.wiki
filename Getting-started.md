@@ -1,10 +1,10 @@
 # Setting up your modloader
 
-You'll need a Fabric or NeoForge instance to play Refined Storage 2.
+You'll need a NeoForge or Fabric instance to play Refined Storage 2.
 
 # Downloading the mod
 
-Refined Storage 2 hasn't been released officially yet so there are no builds available on CurseForge at the moment.
+Refined Storage 2 hasn't been released officially yet so there are no builds available on CurseForge or Modrinth at the moment.
 
 A new version is built after every commit which you can
 download [here](https://github.com/refinedmods/refinedstorage2/actions/workflows/build.yml?query=branch%3Adevelop).
@@ -12,11 +12,11 @@ download [here](https://github.com/refinedmods/refinedstorage2/actions/workflows
 If you want to use a more stable version, head over to
 the [releases](https://github.com/refinedmods/refinedstorage2/releases) page.
 
-Use the `refinedstorage2-platform-fabric-{version}.jar` or `refinedstorage2-platform-forge-{version}.jar` JAR file, depending on your modloader of choice.
+Use the `refinedstorage-platform-fabric-{version}.jar` or `refinedstorage-platform-forge-{version}.jar` JAR file, depending on your modloader of choice.
 
 # Installing the mod
 
-Place the Refined Storage 2 JAR file in the `mods/` directory of your instance, or, add it via the launcher that you are
+Place the Refined Storage JAR file in the `mods/` directory of your instance, or, add it via the launcher that you are
 using.
 
 # Configuring the mod

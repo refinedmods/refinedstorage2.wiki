@@ -33,9 +33,9 @@ See: https://github.com/refinedmods/refinedstorage2/wiki/Dependencies
 
 Here, on this GitHub repository: https://github.com/refinedmods/refinedstorage2/issues
 
-# Why are there so many features missing?
+# Why are there features missing?
 
-Refined Storage 2 is still in development so many features are missing, don't be disappointed.
+Because Refined Storage 2 is still unfinished, in development.
 
 # Where can we find a roadmap? How can we track progress?
 
@@ -50,10 +50,9 @@ The mod is developed in milestones, and every milestone gets a few releases.
 - [x] Milestone 3 has been completed and brought more networking and wireless access tools.
 - [ ] Milestone 4 is in progress and will bring autocrafting.
 
-
 # What Minecraft version do these milestone releases support?
 
-See [Development history](https://github.com/refinedmods/refinedstorage2/wiki/Development-history)
+See [[Development history]]
 
 # When is Refined Storage 2 "done"? Can you give an ETA?
 
@@ -96,8 +95,4 @@ No, and I'm just now realizing that the name "RS2" has a connotation with "AE2".
 
 # When will Refined Storage 2 be released on CurseForge or Modrinth?
 
-*As of July 2024*
-
-No ETA will be given and not for the near future. In this stage of development, the mod is too unstable and incomplete to warrant a CurseForge or Modrinth release.
-
-Refined Storage 2 will get an official release if it reaches feature parity with Refined Storage 1.
+Refined Storage 2 will get an official release on CurseForge and Modrinth if it reaches feature parity with Refined Storage 1.

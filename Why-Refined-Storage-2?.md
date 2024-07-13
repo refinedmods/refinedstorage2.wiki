@@ -13,5 +13,3 @@ The mod is being rewritten with an enhanced focus on quality (that's why it is t
 In terms of features the mod will largely stay the same. There will be some subtle differences here and there, but nothing too huge. See it as a new coat of paint.
 
 Because I'm working full-time, I have to divide my time better. Time is the most precious thing in life and in my free time I want to work on things that I enjoy the most. Working on RS 2 gives me the most enjoyment, so most time will be going to that.
-
-Does this mean that RS 1 is being "abandoned"? No, absolutely not. We will still try to keep doing releases and apply bugfixes from myself and the community.

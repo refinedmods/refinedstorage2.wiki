@@ -21,6 +21,6 @@ using.
 
 # Configuring the mod
 
-Refined Storage 2 auto-generates a `refinedstorage2.toml` config file in the `config/` directory of your instance.
+Refined Storage 2 auto-generates a `refinedstorage.toml` config file in the `config/` directory of your instance.
 
 It is possible to edit the config in-game through [ClothConfig](https://github.com/shedaniel/cloth-config) on Fabric as well.

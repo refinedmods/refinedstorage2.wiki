@@ -43,4 +43,4 @@
 | v2.0.0-milestone.4.5      |                   |                                                                                        | 
 | v2.0.0-milestone.4.6      |                   | Pattern Grid and Pattern                                                               | 
 | v2.0.0-milestone.4.7      | 1.21.1            |                                                                                        | 
-| *v2.0.0-milestone.4.8*    |                   | *In progress: Crafter*                                                                 | 
+| *v2.0.0-milestone.4.8*    |                   | *In progress: Autocrafter*                                                             | 

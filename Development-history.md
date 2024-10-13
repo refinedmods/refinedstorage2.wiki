@@ -9,7 +9,7 @@
 | v2.0.0-milestone.2.1      | 1.19.1            | Importer                                                                               |
 | v2.0.0-milestone.2.2      |                   | Speed Upgrade, Stack Upgrade                                                           |
 | v2.0.0-milestone.2.3      | 1.19.2            |                                                                                        |
-| v2.0.0-milestone.2.4      |                   | Exporters, Interface and External Storage                                              |
+| v2.0.0-milestone.2.4      |                   | Exporter, Interface and External Storage                                               |
 | v2.0.0-milestone.2.5      |                   |                                                                                        |
 | v2.0.0-milestone.2.6      |                   |                                                                                        |
 | v2.0.0-milestone.2.7      | 1.19.3            | Merged Fluid Grid and item Grid into one generic Grid                                  |

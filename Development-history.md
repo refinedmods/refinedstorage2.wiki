@@ -44,5 +44,5 @@
 | v2.0.0-milestone.4.6      |                   | Pattern Grid and Pattern                                                               | 
 | v2.0.0-milestone.4.7      | 1.21.1            |                                                                                        | 
 | v2.0.0-milestone.4.8      |                   | Autocrafter                                                                            | 
-| *v2.0.0-milestone.4.9*    |                   | Autocrafter Manager                                                                    |  
+| v2.0.0-milestone.4.9      |                   | Autocrafter Manager                                                                    |  
 | *v2.0.0-milestone.4.10*   |                   | *In progress: Autocrafter Monitor*                                                     |

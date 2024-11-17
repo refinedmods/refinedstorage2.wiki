@@ -11,6 +11,9 @@ Refined Storage 2 has no required dependencies.
 - [Refined Storage - EMI Integration](https://github.com/refinedmods/refinedstorage-emi-integration)
 - [Refined Storage - Curios Integration](https://github.com/refinedmods/refinedstorage-curios-integration)
 - [Refined Storage - Mekanism Integration](https://github.com/refinedmods/refinedstorage-mekanism-integration) (Work in progress)
+- [Refined Storage - Quartz Architect](https://github.com/refinedmods/refinedstorage-quartz-architect) (Work in progress)
+- [Refined Storage - Quartz Arsenal](https://github.com/refinedmods/refinedstorage-quartz-arsenal) (Work in progress)
+- [Refined Storage - Over Capacity](https://github.com/refinedmods/refinedstorage-over-capacity) (Work in progress)
 
 # Refined Storage 2 for Fabric
 
@@ -27,5 +30,8 @@ and [Team Reborn Energy](https://github.com/TechReborn/Energy). You do not need 
 - [Refined Storage - REI Integration](https://github.com/refinedmods/refinedstorage-rei-integration)
 - [Refined Storage - EMI Integration](https://github.com/refinedmods/refinedstorage-emi-integration)
 - [Refined Storage - Trinkets Integration](https://github.com/refinedmods/refinedstorage-trinkets-integration)
+- [Refined Storage - Quartz Architect](https://github.com/refinedmods/refinedstorage-quartz-architect) (Work in progress)
+- [Refined Storage - Quartz Arsenal](https://github.com/refinedmods/refinedstorage-quartz-arsenal) (Work in progress)
+- [Refined Storage - Over Capacity](https://github.com/refinedmods/refinedstorage-over-capacity) (Work in progress)
 
 An in-game configuration screen is accessible via [ModMenu](https://github.com/TerraformersMC/ModMenu).

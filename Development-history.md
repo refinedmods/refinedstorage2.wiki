@@ -46,4 +46,5 @@
 | v2.0.0-milestone.4.8      |                   | Autocrafter                                                                            | 
 | v2.0.0-milestone.4.9      |                   | Autocrafter Manager                                                                    |
 | v2.0.0-milestone.4.10     |                   | Autocrafting Monitor                                                                   |
-| *v2.0.0-milestone.4.11*   |                   | *In progress: Autocrafting engine*                                                     |
+| v2.0.0-milestone.4.11     |                   | Separate insert/extract storage priorities                                             |
+| *v2.0.0-milestone.4.12*   |                   | *In progress: Autocrafting engine*                                                     |

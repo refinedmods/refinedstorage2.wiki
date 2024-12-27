@@ -1,5 +1,5 @@
 # What is Refined Storage 2?
-Refined Storage 2 is the next major version, an evolution, of Refined Storage (1).
+Refined Storage 2 is the next major version, an evolution, of Refined Storage (1) for Minecraft 1.21.1.
 
 # What is the difference between Refined Storage 2 and Refined Storage 1?
 

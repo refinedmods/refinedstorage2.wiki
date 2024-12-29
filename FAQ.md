@@ -3,9 +3,10 @@ Refined Storage 2 is the next major version, an evolution, of Refined Storage (1
 
 # What is the difference between Refined Storage 2 and Refined Storage 1?
 
-In terms of features the mod will largely stay the same. There will be some subtle differences here and there, but nothing too huge. See it as a new coat of paint. When Refined Storage 2 nears completion, we will share a list of the most important changes.
+In terms of features the mod will largely stay the same. There will be some changes and new features here and there. 
+When Refined Storage 2 is completed, we will share a list of the most important changes.
 
-Besides slight changes to the existing feature set, Refined Storage 2 will have support for the Fabric mod loader (along the NeoForge mod loader).
+Besides changes to the existing feature set, Refined Storage 2 will have support for the Fabric mod loader (along the NeoForge mod loader).
 
 # Will Refined Storage 2 replace Refined Storage 1?
 

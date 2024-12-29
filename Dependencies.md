@@ -10,7 +10,7 @@ Refined Storage 2 has no required dependencies.
 - [Refined Storage - REI Integration](https://github.com/refinedmods/refinedstorage-rei-integration)
 - [Refined Storage - EMI Integration](https://github.com/refinedmods/refinedstorage-emi-integration)
 - [Refined Storage - Curios Integration](https://github.com/refinedmods/refinedstorage-curios-integration)
-- [Refined Storage - Mekanism Integration](https://github.com/refinedmods/refinedstorage-mekanism-integration) (Work in progress)
+- [Refined Storage - Mekanism Integration](https://github.com/refinedmods/refinedstorage-mekanism-integration)
 - [Refined Storage - Quartz Arsenal](https://github.com/refinedmods/refinedstorage-quartz-arsenal) (Work in progress)
 - [Refined Storage - Quartz Accessories](https://github.com/refinedmods/refinedstorage-quartz-accessories) (Work in progress)
 - [Refined Storage - Over Capacity](https://github.com/refinedmods/refinedstorage-over-capacity) (Work in progress)

@@ -22,9 +22,15 @@ See [[Why Refined Storage 2?]]
 
 See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#downloading-the-mod
 
+You need a **single** JAR file.
+Use the `refinedstorage-fabric-{version}.jar` or `refinedstorage-neoforge-{version}.jar` JAR file, depending on your modloader of choice.
+
 # How do I install Refined Storage 2?
 
 See: https://github.com/refinedmods/refinedstorage2/wiki/Getting-started#installing-the-mod
+
+You need a **single** JAR file.
+Use the `refinedstorage-fabric-{version}.jar` or `refinedstorage-neoforge-{version}.jar` JAR file, depending on your modloader of choice.
 
 # Does Refined Storage 2 have any dependencies?
 

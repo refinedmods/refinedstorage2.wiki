@@ -12,7 +12,8 @@ download [here](https://github.com/refinedmods/refinedstorage2/actions/workflows
 If you want to use a more stable version, head over to
 the [releases](https://github.com/refinedmods/refinedstorage2/releases) page.
 
-Use the `refinedstorage-platform-fabric-{version}.jar` or `refinedstorage-platform-neoforge-{version}.jar` JAR file, depending on your modloader of choice.
+You need a **single** JAR file.
+Use the `refinedstorage-fabric-{version}.jar` or `refinedstorage-neoforge-{version}.jar` JAR file, depending on your modloader of choice.
 
 # Installing the mod
 

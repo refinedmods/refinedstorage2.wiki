@@ -49,4 +49,3 @@
 | v2.0.0-milestone.4.11     |                   | Separate insert/extract storage priorities                                             |
 | v2.0.0-milestone.4.12     |                   | Autocrafting engine                                                                    |
 | *v2.0.0-milestone.4.13*   |                   | *Autocrafting Upgrade, Relay support for autocrafting*                                 |
-| *v2.0.0-milestone.4.14*   |                   | *Bugfixes and release preparation*                                                     |

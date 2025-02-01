@@ -48,4 +48,5 @@
 | v2.0.0-milestone.4.10     |                   | Autocrafting Monitor                                                                   |
 | v2.0.0-milestone.4.11     |                   | Separate insert/extract storage priorities                                             |
 | v2.0.0-milestone.4.12     |                   | Autocrafting engine                                                                    |
-| *v2.0.0-milestone.4.13*   |                   | *Autocrafting Upgrade, subnetworking support for autocrafting*                         |
+| v2.0.0-milestone.4.13     |                   | Subnetworking support for autocrafting                                                 |
+| *v2.0.0-milestone.4.14*   |                   | *Autocrafting Upgrade*                                                                 |

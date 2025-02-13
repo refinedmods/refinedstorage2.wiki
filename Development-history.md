@@ -12,7 +12,7 @@
 | v2.0.0-milestone.2.4      |                   | Exporter, Interface and External Storage                                               |
 | v2.0.0-milestone.2.5      |                   |                                                                                        |
 | v2.0.0-milestone.2.6      |                   |                                                                                        |
-| v2.0.0-milestone.2.7      | 1.19.3            | Merged Fluid Grid and item Grid into one generic Grid                                  |
+| v2.0.0-milestone.2.7      | 1.19.3            | Merged fluid grid and item grid into one generic grid                                  |
 | v2.0.0-milestone.2.8      |                   | Crafting Grid, colored cables                                                          |
 | v2.0.0-milestone.2.9      |                   | Detector                                                                               |
 | v2.0.0-milestone.2.10     | 1.19.4            | Destructor, Fortune Upgrade, Silk Touch Upgrade                                        |

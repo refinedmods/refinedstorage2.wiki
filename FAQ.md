@@ -52,10 +52,10 @@ There are multiple ways to check progress:
 
 The mod is developed in milestones, and every milestone gets a few releases.
 
-- [x] Milestone 1 has been completed and brought all the core features, basic functionality.
-- [x] Milestone 2 has been completed and brought features related to input/output, interacting with the world.
-- [x] Milestone 3 has been completed and brought more networking and wireless access tools.
-- [ ] Milestone 4 is in progress and will bring autocrafting.
+- Milestone 1 brought all the core features, basic functionality.
+- Milestone 2 brought features related to input/output, interacting with the world.
+- Milestone 3 brought more networking and wireless access tools.
+- Milestone 4 brought autocrafting.
 
 # What Minecraft version do these milestone releases support?
 

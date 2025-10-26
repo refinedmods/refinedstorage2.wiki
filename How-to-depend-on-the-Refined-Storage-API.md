@@ -20,6 +20,8 @@ repositories {
 
 Once you've added the Maven repository, you may start adding dependencies.
 
+For the value of `refinedstorageVersion` mentioned below, you may check the [GitHub releases](https://github.com/refinedmods/refinedstorage2/releases).
+
 ### On NeoForge
 
 ```gradle

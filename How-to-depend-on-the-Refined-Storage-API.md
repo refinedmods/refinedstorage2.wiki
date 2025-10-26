@@ -56,4 +56,4 @@ This common project uses Mojang mappings.
 
 If you are planning to make a multiplatform mod, you can use the Refined Architect Gradle build plugin.
 
-Check out the [https://github.com/refinedmods/refinedarchitect-template](Refined Architect template repository) for more info.
+Check out the [Refined Architect template repository](https://github.com/refinedmods/refinedarchitect-template) for more info.

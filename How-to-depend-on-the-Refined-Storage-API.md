@@ -16,11 +16,7 @@ repositories {
 }
 ```
 
-We would like to thank CreeperHost for hosting Refined Storage.
-
-<a href="https://www.creeperhost.net">
-<img src="https://www.creeperhost.net/images/logo.svg" alt="CreeperHost logo" width="200">
-</a>
+We would like to thank [CreeperHost](https://www.creeperhost.net) for hosting Refined Storage.
 
 ## Adding dependencies
 

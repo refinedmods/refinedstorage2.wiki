@@ -16,6 +16,12 @@ repositories {
 }
 ```
 
+We would like to thank CreeperHost for hosting Refined Storage.
+
+<a href="https://www.creeperhost.net">
+<img src="https://www.creeperhost.net/images/logo.svg" alt="CreeperHost logo" width="200">
+</a>
+
 ## Adding dependencies
 
 Once you've added the Maven repository, you may start adding dependencies.

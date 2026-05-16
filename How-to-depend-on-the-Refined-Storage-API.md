@@ -38,7 +38,7 @@ dependencies {
 
 ```gradle
 dependencies {
-    modApi("com.refinedmods.refinedstorage:refinedstorage-fabric:${refinedstorageVersion}")
+    api("com.refinedmods.refinedstorage:refinedstorage-fabric:${refinedstorageVersion}")
 }
 ```
 
